@@ -1,1 +1,1 @@
-hello footer!
+hello sidebar!
