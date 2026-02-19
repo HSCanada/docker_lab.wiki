@@ -6,3 +6,8 @@ Setup lab
 * network
 * 172.16.44.17 -> br.hsa.ca
 
+docker image store
+ docker login  forgejo.dev.tcrow.io
+ docker tag hello-world:latest forgejo.dev.tcrow.io/trevor/myhello
+ docker push forgejo.dev.tcrow.io/trevor/myhello
+ docker pull forgejo.dev.tcrow.io/trevor/myhello
