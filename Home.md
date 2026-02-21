@@ -11,3 +11,6 @@ docker image store
  docker tag hello-world:latest forgejo.dev.tcrow.io/trevor/myhello
  docker push forgejo.dev.tcrow.io/trevor/myhello
  docker pull forgejo.dev.tcrow.io/trevor/myhello
+
+
+docker [migrate](https://oneuptime.com/blog/post/2026-02-08-how-to-migrate-docker-containers-from-one-server-to-another/view)
