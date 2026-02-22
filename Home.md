@@ -14,3 +14,9 @@ docker image store
 
 
 docker [migrate](https://oneuptime.com/blog/post/2026-02-08-how-to-migrate-docker-containers-from-one-server-to-another/view)
+fix wiki logo
+ $wgLogos = [
+         '1x' => "$wgResourceBasePath/images/5/5e/Analytical_ICON-02-wiki2.png",
+         'icon' => "$wgResourceBasePath/images/5/5e/Analytical_ICON-02-wiki2.png"
+ ];
+
