@@ -1,9 +1,12 @@
 Welcome to the docker_lab wiki!
 
 # Setup Hardware
+
+wget iso -> HERE
+
 ## Create VM
 - 🏠  Hostname: docker-lab-qa
-- 🚀  Creating a Debian 13 VM using the above advanced settings
+- 🚀  Creating a Debian 13.3 VM using the above advanced settings
 - 🧠  CPU Cores: 2
 - 🛠️  RAM Size: 2048
 - 💾  Disk Size: 32G
@@ -42,7 +45,7 @@ cd /
 sudo chmod 775 /srv/
 sudo chown -R root:docker /srv/
 ~~~
-2. setup ssh key, with passphrase `ssh-keygen -t ed25519 -C "trevor_crowley@hotmail.com"`
+2. setup ssh key, with passphrase `ssh-keygen -t ed25519 -C "trevor@lab-qa.tcrow.io"
     - copy key to github `cat ~/.ssh/id_ed25519.pub`
 3. pull repo
 ~~~
@@ -78,7 +81,7 @@ Your cert is in:                /home/trevor/.acme.sh/lab-qa.tcrow.io_ecc/lab-qa
 Your cert key is in:            /home/trevor/.acme.sh/lab-qa.tcrow.io_ecc/lab-qa.tcrow.io.key
 The intermediate CA cert is in: /home/trevor/.acme.sh/lab-qa.tcrow.io_ecc/ca.cer
 
-3. add hosts
+3. add Proxy Hosts
 | Source | Destination | Config  |
 | :--- | :--- | :--- |
 | http://dockhand.lab-qa.tcrow.io | http://192.168.88.40:3000  | SSL, websocket=yes |
@@ -106,7 +109,8 @@ The intermediate CA cert is in: /home/trevor/.acme.sh/lab-qa.tcrow.io_ecc/ca.cer
 
 
 ### forgejo
-1. admin user trevor / trevor_crowley@hotmail.com / pwd
+1. admin user trevor / trevor_crowley@hotmail.com / pwd from vw
+    - update http -> https `/data/gitea/conf/app.ini`
 2. add brs organization
 3. setup github pull mirrors
     - [brs](https://github.com/HSCanada/BRS.git)
@@ -114,11 +118,14 @@ The intermediate CA cert is in: /home/trevor/.acme.sh/lab-qa.tcrow.io_ecc/ca.cer
     - [br_ssas](https://github.com/HSCanada/br_ssas.git)
     - [docker_lab](https://github.com/HSCanada/docker_lab.git)
     - [br_docker](https://github.com/HSCanada/br_docker.git)
-
-test
- docker tag hello-world:latest forgejo.dev.tcrow.io/trevor/myhello
- docker push forgejo.dev.tcrow.io/trevor/myhello
- docker pull forgejo.dev.tcrow.io/trevor/myhello
+4. test clone https, git
+    1. make new repo test_me
+    2. clone iti
+    3. edit, push
+5. test docker registry
+ docker tag hello-world:latest forgejo.lab-qa.tcrow.io/trevor/myhello
+ docker push forgejo.lab-qa.tcrow.io/trevor/myhello
+ docker pull forgejo.lab-qa.tcrow.io/trevor/myhello
 
 
 
