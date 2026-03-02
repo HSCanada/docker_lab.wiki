@@ -45,7 +45,7 @@ cd /
 sudo chmod 775 /srv/
 sudo chown -R root:docker /srv/
 ~~~
-2. setup ssh key, with passphrase `ssh-keygen -t ed25519 -C "trevor@lab-qa.tcrow.io"
+2. setup ssh key, with passphrase `ssh-keygen -t ed25519 -C "trevor@lab-qa.tcrow.io"`
     - copy key to github `cat ~/.ssh/id_ed25519.pub`
 3. pull repo
 ~~~
@@ -77,11 +77,12 @@ curl lab-qa.tcrow.io:81
 
 
 setup cert for [porkbun](https://github.com/acmesh-official/acme.sh/wiki/dnsapi2#dns_porkbun)
-Your cert is in:                /home/trevor/.acme.sh/lab-qa.tcrow.io_ecc/lab-qa.tcrow.io.cer
-Your cert key is in:            /home/trevor/.acme.sh/lab-qa.tcrow.io_ecc/lab-qa.tcrow.io.key
-The intermediate CA cert is in: /home/trevor/.acme.sh/lab-qa.tcrow.io_ecc/ca.cer
-
+>Your cert is in:                /home/trevor/.acme.sh/lab-qa.tcrow.io_ecc/lab-qa.tcrow.io.cer
+>Your cert key is in:            /home/trevor/.acme.sh/lab-qa.tcrow.io_ecc/lab-qa.tcrow.io.key
+>The intermediate CA cert is in: /home/trevor/.acme.sh/lab-qa.tcrow.io_ecc/ca.cer
+>
 3. add Proxy Hosts
+
 | Source | Destination | Config  |
 | :--- | :--- | :--- |
 | http://dockhand.lab-qa.tcrow.io | http://192.168.88.40:3000  | SSL, websocket=yes |
@@ -128,7 +129,6 @@ The intermediate CA cert is in: /home/trevor/.acme.sh/lab-qa.tcrow.io_ecc/ca.cer
  docker pull forgejo.lab-qa.tcrow.io/trevor/myhello
 
 
-
 - zetup public dnssd
 docker image store
 
@@ -140,3 +140,4 @@ fix wiki logo
          'icon' => "$wgResourceBasePath/images/5/5e/Analytical_ICON-02-wiki2.png"
  ];
 
+![alt text](test.excalidraw.svg)
